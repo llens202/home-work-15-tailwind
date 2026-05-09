@@ -3,156 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>       
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <title>Tailwind</title>       
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="container text-center mt-3">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Фільми</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDarkDropdown" aria-controls="navbarNavDarkDropdown" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+    <div class="flex justify-center items-center h-screen bg-gray-100">
+  <!-- Основна картка -->
+  <div class="max-w-sm bg-white rounded-2xl shadow-lg p-6 text-center">
+    
+    <!-- Аватар -->
+    <img class="w-24 h-24 rounded-full mx-auto border-4 border-blue-500" src="./images/photo_2026-03-30_16-04-08.jpg" alt="Profile">
+    
+    <!-- Текстовий блок -->
+    <div class="mt-4">
+      <h2 class="text-xl font-bold text-gray-800">Ярослав Програміст</h2>
+      <p class="text-blue-600 font-medium">Frontend Developer</p>
+      <p class="text-gray-500 mt-2">Вивчаю Tailwind CSS, щоб створювати стильні інтерфейси швидко та легко.</p>
+    </div>
+    
+    <!-- Кнопка -->
+    <button class="mt-6 px-6 py-2 bg-blue-500 text-white rounded-full hover:bg-blue-600 transition duration-300 bg-mint-500">
+      Написати мені
     </button>
-    <div class="collapse navbar-collapse" id="navbarNavDarkDropdown">
-      <ul class="navbar-nav">
-        <li class="nav-item dropdown">
-          <button class="btn btn-dark dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
-            ТОП-100
-          </button>
-          <ul class="dropdown-menu dropdown-menu-dark">
-            <li><a class="dropdown-item" href="#">За коментарями</a></li>
-            <li><a class="dropdown-item" href="#">За переглядами</a></li>
-            <li><a class="dropdown-item" href="#">За рейтингом</a></li>
-          </ul>
-        </li>
-      </ul>
-    </div>
-  </div>
-</nav>
-</header>
-
-<main class="container text-center mt-3">
-    <div class="row g-3">
-         <div class="col-12 col-md-6 col-lg-3">
-            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></button>
-  </div>
-
-    <div class="carousel-inner border rounded">
-    <div class="carousel-item active">
-      <img src="./images/pexels-aboodi-31534263.jpg" class="d-block w-100" alt="Слайд 1">
-    </div>
-    <div class="carousel-item">
-      <img src="./images/pexels-izafi-28466908.jpg" class="d-block w-100" alt="Слайд 2">
-    </div>
-    <div class="carousel-item">
-      <img src="./images/pexels-lebele-15793147.jpg" class="d-block w-100" alt="Слайд 3">
-    </div>
-    <div class="carousel-item">
-      <img src="./images/pexels-shox-31251176.jpg" class="d-block w-100" alt="Слайд 3">
-    </div>
-  </div>
-
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon"></span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-    <span class="carousel-control-next-icon"></span>
-  </button>
-</div>
-</div>
-        <div class="col-12 col-md-6">
-            <div class="accordion accordion-flush" id="accordionFlushExample">
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
-        Що таке Bootstrap?
-      </button>
-    </h2>
-    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">Bootstrap – це інструментарій відкритого коду для розробки з використанням HTML, CSS і JavaScript. Ми використовуємо його для створення адаптивних і мобільно-оптимізованих веб-сайтів. Він надає нам готові стилі та компоненти, що дозволяє швидко розробляти інтерфейси користувачів, не починаючи з нуля.
-
-        Bootstrap містить систему сітки для створення макетів сторінок, компоненти інтерфейсу, такі як кнопки, картки, модальні вікна, і JavaScript плагіни для додавання інтерактивності до веб-сторінок. Його використання спрощує і прискорює процес розробки веб-сайтів, роблячи їх одночасно сумісними з різними пристроями та браузерами.</div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
-        Що таке фреймворк (framework)?
-      </button>
-    </h2>
-    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">Framework - це набір бібліотек та інструментів, які ми використовуємо для спрощення розробки програмного забезпечення. Він надає готову структуру, яку ми можемо використовувати для створення своїх додатків, що дозволяє нам зосередитися на основній логіці, а не на низькорівневих деталях.</div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-       Що таке бібліотека (library)?
-      </button>
-    </h2>
-    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">Бібліотека (library) – це зібрання попередньо написаного коду, яке ми використовуємо у своїх програмах для вирішення специфічних задач. Вона містить функції, класи, об'єкти та інші елементи програмування, які дозволяють нам не писати код з нуля для загальних задач. Використовуючи бібліотеки, ми можемо значно зменшити час розробки та підвищити надійність своїх додатків, оскільки ці бібліотеки зазвичай проходять ретельне тестування та оптимізацію.</div>
-    </div>
+    
   </div>
 </div>
-</div>
-        <div class="col-12 col-md-6 col-lg-3">
-             <div class="input-group mb-3">
-      <form class="p-3 border rounded bg-light">
-                    <h5 class="mb-3">Зворотний зв'язок</h5>
-                    <div class="mb-3">
-                        <label class="form-label">Ваше ім'я</label>
-                        <input type="text" class="form-control" placeholder="Іван Іванов">
-                    </div>
-                    <div class="mb-3">
-                        <label class="form-label">Email</label>
-                        <input type="email" class="form-control" placeholder="name@example.com">
-                    </div>
-                    <div class="mb-3">
-                        <label class="form-label">Тема звернення</label>
-                        <select class="form-select">
-                            <option>Питання</option>
-                            <option>Пропозиція</option>
-                        </select>
-                    </div>
-                    <div class="mb-3">
-                        <label class="form-label">Повідомлення</label>
-                        <textarea class="form-control" rows="3"></textarea>
-                    </div>
-                    <div class="mb-3 form-check">
-                        <input type="checkbox" class="form-check-input" id="check">
-                        <label class="form-check-label" for="check">Згоден з умовами</label>
-                    </div>
-                    <button type="submit" class="btn btn-primary w-100">Надіслати</button>
-                </form>
-            </div>
-      </div>
-  </div>
 
 
-</main>
 
-<footer class="container text-center mt-3">
-        <div class="bg-dark text-white mt-5 py-3">
-    <div class="container d-flex justify-content-between align-items-center">
-        <span>© 2026 Фільми</span>
-        <ul class="nav">
-            <li class="nav-item"><a href="#" class="nav-link text-white px-2">Контакти</a></li>
-            <li class="nav-item"><a href="#" class="nav-link text-white px-2">Про нас</a></li>
-        </ul>
-    </div>
-    </div>
-
-</footer>
     
 </body>
 </html>
