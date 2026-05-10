@@ -9,30 +9,47 @@
 </head>
 <body>
 
-    <div class="flex justify-center items-center h-screen bg-gray-100">
-  <!-- Основна картка -->
-  <div class="max-w-sm bg-white rounded-2xl shadow-lg p-6 text-center">
-    
-    <!-- Аватар -->
-    <img class="w-24 h-24 rounded-full mx-auto border-4 border-blue-500" src="./images/photo_2026-03-30_16-04-08.jpg" alt="Profile">
-    
-    <!-- Текстовий блок -->
-    <div class="mt-4">
-      <h2 class="text-xl font-bold text-gray-800">Ярослав Програміст</h2>
-      <p class="text-blue-600 font-medium">Frontend Developer</p>
-      <p class="text-gray-500 mt-2">Вивчаю Tailwind CSS, щоб створювати стильні інтерфейси швидко та легко.</p>
+  <section class="relative h-screen flex items-center justify-center overflow-hidden">
+    <!-- Фонове зображення з затемненням -->
+    <div class="absolute inset-0 z-0">
+      <img src="./images/muscle.jpg" 
+           alt="Gym background"
+           class="w-full h-full object-cover opacity-50">
+      <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/60"></div>
     </div>
+
+    <!-- Контент -->
+    <div class="relative z-10 max-w-4xl px-6 text-center">
+      <span class="inline-block px-4 py-1 mb-6 text-sm font-semibold tracking-widest text-black uppercase bg-yellow-400 rounded-full">
+        Час діяти зараз
+      </span>
+      
+      <h1 class="mb-6 text-5xl font-black tracking-tight text-white uppercase md:text-8xl italic">
+        Побудуй тіло <br>
+        <span class="text-yellow-400">своєї мрії</span>
+      </h1>
+      
+      <p class="mb-10 text-lg text-gray-200 md:text-xl max-w-2xl mx-auto">
+        Твоє ідеальне тіло — це не подарунок долі, а результат кожного твого тренування. Перестань шукати виправдання, почни сьогодні.
+      </p>
+
+      <div class="flex flex-col space-y-4 sm:flex-row sm:space-y-0 sm:space-x-6 justify-center">
+        <a href="#" class="px-8 py-4 text-lg font-bold text-black uppercase transition bg-yellow-400 rounded-md hover:bg-yellow-500 transform hover:scale-105">
+          Записатися на тренування
+        </a>
+        <a href="#" class="px-8 py-4 text-lg font-bold text-white uppercase transition border-2 border-white rounded-md hover:bg-white hover:text-black">
+          Дивитись програми
+        </a>
+      </div>
+    </div>
+
     
-    <!-- Кнопка -->
-    <button class="mt-6 px-6 py-2 bg-blue-500 text-white rounded-full hover:bg-blue-600 transition duration-300 bg-mint-500">
-      Написати мені
-    </button>
-    
-  </div>
-</div>
-
-
-
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+        <svg class="w-6 h-6 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+        </svg>
+    </div>
+  </section>
     
 </body>
 </html>
